@@ -1,1 +1,1 @@
-Welcome to the tc2 wiki!
+Welcome to the Team Comtress 2 wiki!
