@@ -7,7 +7,7 @@ This guide will teach you how to build and run Team Comtress 2 locally!
 3. Open `everything.sln` in Visual Studio 2022 or later.
 4. Switch the build configuration from `Debug` to `Release`.
 5. Build the solution.
-6. Run `./game_clean/pak.sh` in Git for Windows Bash.
+6. Run `./game_clean/dlpak.sh` in Git for Windows Bash.
 7. Launch TC2 by running `tc2.bat` for the client or `start_dedicated_tc2.bat` for the server.
 
 ## Debugging
