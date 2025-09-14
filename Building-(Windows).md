@@ -1,5 +1,7 @@
 This guide will teach you how to build and run Team Comtress 2 locally!
 
+## Building
+
 1. Go to the `src/` directory
 2. Run `createallprojects.bat`
 3. Open `everything.sln` in Visual Studio 2022 or later.
