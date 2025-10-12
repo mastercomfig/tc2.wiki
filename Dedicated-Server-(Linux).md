@@ -2,11 +2,11 @@
 
 You can install TC2 on a VPS or server rack and run it as a Source dedicated server.
 
-1. Create a TC2 folder with `mkdir -p /home/$USER/bin/tc2`.
+1. Create a TC2 folder with `mkdir -p /home/$USER/bin/tc2server`.
 
 2. Get a ZIP of the game onto your server, and extract it into this new folder. Additional instructions:
 
-    1. `cd /home/$USER/bin/tc2`
+    1. `cd /home/$USER/bin/tc2server`
     2. Transfer/download the ZIP, using rsync or scp, or some other method.
     3. `sudo apt install 7zip`
     4. `7z x game.zip`
@@ -28,7 +28,7 @@ You can install TC2 on a VPS or server rack and run it as a Source dedicated ser
 
 9. Run `ln -s /home/$USER/.local/share/Steam/steamcmd/linux64/steamclient.so /home/$USER/.steam/sdk64/steamclient.so`.
 
-10. In the `tc2` folder, run `./start_dedicated_tc2.sh -nosteamclient`.
+10. In the `tc2server/` folder, run `./start_dedicated_tc2.sh -nosteamclient`.
 
 # Desktop Dedicated Server
 
@@ -39,6 +39,6 @@ On a normal desktop that runs a graphical session with Steam, you can also run a
 3. In Steam, install Source SDK Base 2013 Dedicated Server.
 4. In Steam, install Steam Linux Runtime 3.0.
 5. Install Team Comtress 2 normally through the itch.app.
-6. In the folder above `tc2/`, link Source SDK Base 2013 Dedicated Server to `tf2ds/` and link Team Fortress 2 to `tf2/`.
+6. In the folder above `tc2/` (the top-level one, not the one _inside_ tc2/), link Source SDK Base 2013 Dedicated Server to `tf2ds/` and link Team Fortress 2 to `tf2/`.
 6. In `tc2/`, run `./start_dedicated_tc2.sh`.
   1. Steam must be running for this to work, as dependencies are checked through Steam.
