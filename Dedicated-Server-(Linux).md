@@ -1,0 +1,43 @@
+# Headless Dedicated Server
+
+You can install TC2 on a VPS and run it as a dedicated server.
+
+1. Create a TC2 folder with `mkdir -p /home/$USER/bin/tc2`.
+
+2. Get a ZIP of the game onto your server, and extract it into this new folder. Additional instructions:
+
+    1. `cd /home/$USER/bin/tc2`
+    2. Transfer/download the ZIP, using rsync or scp, or some other method.
+    3. `sudo apt install 7zip`
+    4. `7z x game.zip`
+    5. `rm game.zip`
+
+3. Install [SteamCMD](https://developer.valvesoftware.com/wiki/SteamCMD).
+
+4. Install Steam Linux Runtime 3.0 (SLR3). Run `steamcmd +force_install_dir ./SteamLinuxRuntime_sniper +login anonymous +app_update 1628350 validate +quit` or define `$SLR_SNIPER_PATH` to the `run` command path for SLR3.
+
+5. Install TF2 Dedicated Server. Run `steamcmd +force_install_dir ./tf2ds +login anonymous +app_update 232250 validate +quit`. You can skip this step if you already have it installed.
+
+6. In the `tc2` folder, run `ln -s /home/$USER/.local/share/Steam/steamcmd/tf2ds ./tf2ds`.
+
+7. In the `tc2` folder, run `ln -s ./tf2ds ./tf2`.
+
+    1. Pro tip: `tf2ds/` is used for dedicated server binaries, and `tf2/` is used for HL2/TF2 assets (VPKs). Since we can get both from one app, we link them together. But if you have another setup, you can link them to the corresponding folders that you have.
+
+8. Run `mkdir -p /home/$USER/.steam/sdk64`.
+
+9. Run `ln -s /home/$USER/.local/share/Steam/steamcmd/linux64/steamclient.so /home/$USER/.steam/sdk64/steamclient.so`.
+
+10. In the `tc2` folder, run `./start_dedicated_tc2.sh -nosteamclient`.
+
+# Desktop Dedicated Server
+
+On a normal desktop that runs a graphical session with Steam, you can also run a dedicated server easily.
+
+1. Open Steam.
+2. In Steam, install Team Fortress 2.
+3. In Steam, install Source SDK Base 2013 Dedicated Server.
+4. In Steam, install Steam Linux Runtime 3.0.
+4. Install Team Comtress 2 normally through the itch.app.
+5. In the TC2 installation folder, run `./start_dedicated_tc2.sh`.
+6. TC2 will automatically find its installed dependencies through Steam, and start the server. Steam must be running for this to happen.
