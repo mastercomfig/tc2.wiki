@@ -18,9 +18,9 @@ You can install TC2 on a VPS or server rack and run it as a Source dedicated ser
 
 5. Install TF2 Dedicated Server. Run `steamcmd +force_install_dir ./tf2ds +login anonymous +app_update 232250 validate +quit`. You can skip this step if you already have it installed.
 
-6. In the `tc2` folder, run `ln -s /home/$USER/.local/share/Steam/steamcmd/tf2ds ./tf2ds`.
+6. In the `bin/` folder, run `ln -s /home/$USER/.local/share/Steam/steamcmd/tf2ds ./tf2ds`.
 
-7. In the `tc2` folder, run `ln -s ./tf2ds ./tf2`.
+7. In the `bin/` folder, run `ln -s ./tf2ds ./tf2`.
 
     1. Pro tip: `tf2ds/` is used for dedicated server binaries, and `tf2/` is used for HL2/TF2 assets (VPKs). Since we can get both from one app, we link them together. But if you have another setup, you can link them to the corresponding folders that you have.
 
