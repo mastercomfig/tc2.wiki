@@ -1,6 +1,6 @@
 # Desktop Dedicated Server
 
-On a normal desktop that runs a graphical session with Steam, you can also run a dedicated server easily.
+On a normal desktop that runs a graphical session with Steam, you can run a dedicated server easily.
 
 1. Open Steam.
 2. In Steam, install Team Fortress 2.
