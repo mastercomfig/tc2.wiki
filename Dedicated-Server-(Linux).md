@@ -1,6 +1,6 @@
 # Headless Dedicated Server
 
-You can install TC2 on a VPS and run it as a dedicated server.
+You can install TC2 on a VPS or server rack and run it as a Source dedicated server.
 
 1. Create a TC2 folder with `mkdir -p /home/$USER/bin/tc2`.
 
