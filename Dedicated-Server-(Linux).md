@@ -4,7 +4,7 @@ You can install TC2 on a VPS or server rack and run it as a Source dedicated ser
 
 1. Create a TC2 folder with `mkdir -p $HOME/bin/tc2server`.
 
-2. Get [a ZIP](https://github.com/mastercomfig/tc2/releases/download/rel/game-linux.zip) of the game onto your server, and extract it into this new folder. Additional instructions:
+2. Get [a ZIP](https://github.com/mastercomfig/tc2/releases/latest/download/game-linux.zip) of the game onto your server, and extract it into this new folder. Additional instructions:
 
     1. `cd $HOME/bin/tc2server`
     2. Transfer/download the ZIP, using rsync or scp, or some other method.
