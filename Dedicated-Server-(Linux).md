@@ -32,6 +32,13 @@ You can install TC2 on a VPS or server rack and run it as a Source dedicated ser
 
 10. In the `tc2server/` folder, run `./start_dedicated_tc2.sh -nosteamclient`.
 
+May need to set the following:
+
+```
+sudo sysctl -w kernel.apparmor_restrict_unprivileged_unconfined=0
+sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+```
+
 # Desktop Dedicated Server
 
 On a normal desktop that runs a graphical session with Steam, you can also run a dedicated server easily.
