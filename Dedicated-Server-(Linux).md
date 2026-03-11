@@ -39,6 +39,8 @@ sudo sysctl -w kernel.apparmor_restrict_unprivileged_unconfined=0
 sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
 ```
 
+Sometimes servers will get stuck in a state where they cannot start and will crash loop. In this case, launch without the `-nosteamclient` parameter once, wait for it to fail and exit, and then launch normally again.
+
 # Desktop Dedicated Server
 
 On a normal desktop that runs a graphical session with Steam, you can also run a dedicated server easily.
