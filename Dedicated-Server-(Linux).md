@@ -16,9 +16,9 @@ You can install TC2 on a VPS or server rack and run it as a Source dedicated ser
 
 4. Install Steam Linux Runtime 3.0 (SLR3). Run `steamcmd +force_install_dir ./SteamLinuxRuntime_sniper +login anonymous +app_update 1628350 validate +quit` or define `$SLR_SNIPER_PATH` to the `run` command path for SLR3. For container setups, you'll want to use the SLR [platform image](https://gitlab.steamos.cloud/steamrt/sniper/platform).
 
-5. Install TF2 Dedicated Server. Run `steamcmd +force_install_dir ./tf2ds +login anonymous +app_update 232250 validate +quit`. You can skip this step if you already have it installed.
+5. Install TF2 Dedicated Server. Run `steamcmd +force_install_dir ./tf2 +login anonymous +app_update 232250 validate +quit`. You can skip this step if you already have it installed.
 
-6. In the `bin/` folder, run `ln -s $HOME/.local/share/Steam/steamcmd/tf2ds ./tf2ds`.
+6. In the `bin/` folder, run `ln -s $HOME/.local/share/Steam/steamcmd/tf2 ./tf2ds`.
 
     1. Note: depending on your distro, you may have to run `ln -s $HOME/.local/share/Steam/tf2ds ./tf2ds` instead
 
