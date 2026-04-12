@@ -20,7 +20,7 @@ You can install TC2 on a VPS or server rack and run it as a Source dedicated ser
 
 6. In the `bin/` folder, run `ln -s $HOME/.local/share/Steam/steamcmd/tf2 ./tf2ds`.
 
-    1. Note: depending on your distro, you may have to run `ln -s $HOME/.local/share/Steam/tf2ds ./tf2ds` instead
+    1. Note: depending on your distro, you may have to run `ln -s $HOME/.local/share/Steam/tf2 ./tf2ds` instead
 
 7. In the `bin/` folder, run `ln -s ./tf2ds ./tf2`.
 
