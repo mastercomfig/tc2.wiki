@@ -1,5 +1,9 @@
 This guide will teach you how to build and run Team Comtress 2 locally!
 
+## Requirements notes
+
+You will need a recent version of Podman. Team Comtress 2 has been tested on Podman 5.6.
+
 ## Building
 
 ```bash
